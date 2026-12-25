@@ -122,7 +122,6 @@ if ! gcloud iam workload-identity-pools providers describe \
 fi
 ```
 
-
 ## 6. GitHub Actionsにサービスアカウントの権限借用を許可
 
 GitHub OIDCで認証されたこのリポジトリのWorkflowに、デプロイ用サービスアカウントの権限を一時的に借用することを許可します。
@@ -175,4 +174,3 @@ gcloud iam service-accounts get-iam-policy \
   "${SERVICE_ACCOUNT_EMAIL}" \
   --project="${PROJECT_ID}"
 ```
-

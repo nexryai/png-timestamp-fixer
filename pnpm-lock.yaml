@@ -535,8 +535,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  enhanced-resolve@5.27.3:
-    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
+  enhanced-resolve@5.28.0:
+    resolution: {integrity: sha512-EgtAtmN3lRLQKxte2iXkH9Bfs/cvmd/t/gaCwwKEGVpJA9dBjeat0EjwmLmnVaVEamuCu69AZjah5ICmOxB6Ag==}
     engines: {node: '>=10.13.0'}
 
   es-module-lexer@2.3.2:
@@ -941,7 +941,7 @@ snapshots:
   '@tailwindcss/node@4.3.5':
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      enhanced-resolve: 5.27.3
+      enhanced-resolve: 5.28.0
       jiti: 2.7.0
       lightningcss: 1.33.0
       magic-string: 1.5.4
@@ -1114,7 +1114,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  enhanced-resolve@5.27.3:
+  enhanced-resolve@5.28.0:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.6
